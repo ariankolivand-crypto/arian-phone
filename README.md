@@ -1,14 +1,21 @@
 # Arian Phone
 
-A native Android dialer starter inspired by Samsung One UI.
+A native Android dialer with a clean One UI-inspired layout and a custom blue phone launcher icon.
 
-## Current implementation
-- Native Android dial pad and system call intent.
-- Requests Android's default dialer role.
-- Reads contacts and recent call log after runtime permission is granted.
-- Includes an InCallService declaration as the starting point for default-dialer integration.
+## Included in this build
+- Dial pad with native tel intent handling.
+- Default dialer role request through Android RoleManager.
+- Contacts list with search, add-contact handoff, tap-to-call and SMS actions.
+- Recent call history with type/date, search and long-press actions.
+- In-call service integration with a full-screen call notification.
+- In-call screen with answer, end, speaker, mute and hold controls.
+- Adaptive and legacy launcher icons.
 
 ## Build
-GitHub Actions builds a debug APK on every push to `main` and on manual workflow dispatch. Open the **Actions** tab, select **Build Arian Phone APK**, and download the `arian-phone-debug-apk` artifact after a successful run.
+GitHub Actions builds a debug APK on pushes to main and publishes it as a GitHub Release. Open the latest release to download app-debug.apk.
 
-This is an initial implementation, not a fully tested replacement for Samsung Phone. Full in-call UI, call controls, dual-SIM handling, and device-specific validation remain to be implemented.
+## Platform notes
+- The user must explicitly select Arian Phone as the default phone app to receive Android Telecom in-call callbacks.
+- Contacts, call history and notification permissions are requested at runtime.
+- Emergency calls remain handled by the system's preloaded dialer.
+- Dual-SIM account selection, call recording, automatic call blocking, call backup/restore and on-device Samsung firmware validation are not included in this build.
