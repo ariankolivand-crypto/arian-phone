@@ -88,7 +88,7 @@ class MainActivity : Activity() {
         search = EditText(this).apply {
             hint = "جست‌وجوی نام یا شماره"
             textSize = 15f
-            singleLine = true
+            setSingleLine(true)
             setPadding(16, 8, 16, 8)
             setBackgroundColor(Color.WHITE)
             visibility = View.GONE
@@ -165,7 +165,7 @@ class MainActivity : Activity() {
             hint = "شماره تلفن"
             textSize = 27f
             gravity = Gravity.CENTER
-            singleLine = true
+            setSingleLine(true)
             inputType = android.text.InputType.TYPE_CLASS_PHONE
             setText(incomingNumber)
             setSelection(text.length)
